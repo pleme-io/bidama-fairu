@@ -10,5 +10,11 @@
     "file": "fairu.b",
     "find": "rescue _e\n  false\nend",
     "replace": "rescue _e\n  true\nend"
+  },
+  {
+    "name": "relative of two equal paths answers a dot",
+    "file": "fairu.b",
+    "find": "  join(\n    concat_lists(map((_s) -> \"..\", drop(shared, from)), drop(shared, to)),\n    \"/\"\n  )",
+    "replace": "  joined = join(\n    concat_lists(map((_s) -> \"..\", drop(shared, from)), drop(shared, to)),\n    \"/\"\n  )\n  if joined == \"\"\n    \".\"\n  else\n    joined\n  end"
   }
 ]

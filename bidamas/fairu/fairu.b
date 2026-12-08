@@ -304,3 +304,7 @@ test "temp_dir makes a new empty directory each call, named after its label"
   assert is_dir?(a) and ls(a) == []
   assert starts_with?(path_basename(a), "fairu-label-")
 end
+
+test "relative returns an empty string when path and base are the same"
+  assert relative("docs/guide.md", "docs/guide.md") == ""
+end
